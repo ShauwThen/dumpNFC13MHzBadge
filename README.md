@@ -42,6 +42,11 @@ pcsc_scan
 2. Put the target (blank) card on the reader.
 3. Run:
 
+On a second terminal :
+```bash
+sudo pcscd -f -d
+```
+Then run
 ```bash
 python3 clone_badge.py
 ```
